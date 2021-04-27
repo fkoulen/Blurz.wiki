@@ -1,5 +1,3 @@
-# Clock
-
 ## Change Image
 You can change the image by changing the `ImagePath` variable in the [Variables] section to the path of your preferred image.
 
