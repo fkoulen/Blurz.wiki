@@ -1,0 +1,1 @@
+See [Projects](https://github.com/fkoulen/Blurz/projects) for information about progress the development of each skin.
