@@ -1,2 +1,2 @@
-A skin that contains buttons to either play Spotify playlists or songs.  
+A skin that contains buttons to play Spotify playlists shuffled.
 Uses [Ledesmablt's spotify-cli](https://github.com/ledesmablt/spotify-cli).
