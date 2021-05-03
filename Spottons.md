@@ -1,1 +1,1 @@
-A skin that contains buttons to play Spotify playlists shuffled.  
+A skin that contains buttons to play Spotify playlists.  
